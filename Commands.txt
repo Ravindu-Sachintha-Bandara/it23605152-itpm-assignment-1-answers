@@ -1,0 +1,10 @@
+# Step 2: Set up the project environment
+cd /d D:\test_automation
+
+# Step 3: Install the required dependencies
+pip install -U pip
+pip install playwright openpyxl
+playwright install
+
+# Step 5: Run the Playwright script (Updated with strict column targeting and safe timeouts)
+python test_automation.py --excel "Assignment 1 - Test cases.xlsx" --url "https://www.pixelssuite.com/chat-translator" --input-col "Input" --expected-col "Expected output" --actual-col "Actual output" --status-col "Status" --wait-ms 10000 --type-delay-ms 150 --slow-mo-ms 500 --save-every 1 --keep-open
